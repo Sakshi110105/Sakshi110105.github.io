@@ -1,42 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sakshi | Portfolio</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4fb; color: #222; }
-    header { background: #5b45d6; color: white; text-align: center; padding: 48px 16px; }
-    main { max-width: 600px; margin: auto; padding: 16px; }
-    section { background: white; border-radius: 8px; padding: 16px 24px; margin-bottom: 16px; }
-body.dark { background: #16161f; color: #eee; }
-body.dark section { background: #24243a; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakshi Singh | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
 </head>
 <body>
-  <header>
-    <h1>Hi, I'm Sakshi</h1>
-    <p>Intern at Elevate Labs</p>
-    <button id="themeButton">Dark mode</button>
+<div class="wrap">
+  <nav><strong>Sakshi Singh</strong><button id="themeButton">Light / Dark</button></nav>
+
+  <header class="hero">
+    <p class="prompt">&gt; whoami</p>
+    <h1>Build. Learn. Secure.</h1>
+    <p class="intro">Hi, I’m Sakshi, a third-year Information Security student at VIT Vellore. I like turning what I learn into working projects.</p>
   </header>
-  <main>
-    <section>
-      <h2>About Me</h2>
-      <p>I am learning web deployment with Git and GitHub.</p>
-    </section>
-    <section>
-      <h2>Skills</h2>
-      <ul>
-        <li>HTML and CSS</li>
-        <li>Git and GitHub</li>
-      </ul>
-    </section>
-  </main>
-<script>
-  const button = document.getElementById("themeButton");
-  button.addEventListener("click", function () {
-    document.body.classList.toggle("dark");
-  });
-</script>
+
+  <h2>Featured project</h2>
+  <div class="feature">
+    <h3>FloraLens</h3>
+    <p>A team project: a web app that identifies plants from photos and lets you ask an AI assistant about them. Built with React, Express, Plant.id and Gemini.</p>
+    <a href="https://github.com/Sakshi110105/flora-lens">See FloraLens code</a>
+  </div>
+
+  <h2>What I work with</h2>
+  <p>C, C++, Java, JavaScript, HTML, CSS, Node.js, Express, Git and GitHub.</p>
+
+  <h2>Internship journal: Elevate Labs</h2>
+  <ol class="days">
+    <li><small>Day 1</small><h3>A landing page</h3>
+      <p>Built “Postcards from Nowhere”, a responsive travel diary page with HTML and CSS.</p>
+      <a href="https://github.com/Sakshi110105/postcards-from-nowhere">See Day 1 code</a></li>
+    <li><small>Day 2</small><h3>A to-do list</h3>
+      <p>Used vanilla JavaScript to add, complete and delete tasks.</p>
+      <a href="https://github.com/Sakshi110105/To-Do-List">See Day 2 code</a></li>
+    <li><small>Day 3</small><h3>My first REST API</h3>
+      <p>Created endpoints to manage a list of books with Node.js and Express.</p>
+      <a href="https://github.com/Sakshi110105/Day3-Book-Management-API">See Day 3 code</a></li>
+    <li><small>Day 4</small><h3>Made for mobile</h3>
+      <p>Turned a desktop-only page into a mobile-friendly one with media queries.</p>
+      <a href="https://github.com/Sakshi110105/responsive-web-design-media-queries">See Day 4 code</a></li>
+    <li><small>Day 5</small><h3>Going live</h3>
+      <p>Deployed this website with GitHub Pages.</p>
+      <a href="https://github.com/Sakshi110105/Sakshi110105.github.io">See Day 5 code</a></li>
+  </ol>
+
+  <footer>
+    Say hello: <a href="mailto:sakshi.singh110105@gmail.com">Email</a> or
+    <a href="https://github.com/Sakshi110105">GitHub</a>
+  </footer>
+</div>
+
 </body>
 </html>
